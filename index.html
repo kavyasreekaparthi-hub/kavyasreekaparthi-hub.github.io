@@ -1,0 +1,551 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kavya Sree | AI Data Analyst Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 70px 8%;
+            scroll-margin-top: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 8%;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            color: #38bdf8;
+        }
+
+        .hero h3 {
+            font-size: 25px;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: 20px auto;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 10px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #38bdf8;
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            background: #1e293b;
+            border: 1px solid #334155;
+            padding: 12px 22px;
+            border-radius: 8px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(260px, 1fr)
+            );
+            gap: 25px;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .project-card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .project-card a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        .education {
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        .education h3 {
+            color: #38bdf8;
+            margin-top: 20px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #cbd5e1;
+        }
+
+        footer {
+            background: #1e293b;
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 80px 6%;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero h3 {
+                font-size: 21px;
+            }
+
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+
+    <header>
+        <h2>Kavya Sree</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#certifications">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+
+    <section class="hero" id="home">
+
+        <h1>Hello, I'm Kavya Sree</h1>
+
+        <h3>Aspiring AI Data Analyst</h3>
+
+        <p>
+            I am an MCA graduate passionate about Data Analytics
+            and Artificial Intelligence. I enjoy transforming
+            raw data into meaningful insights using Python,
+            SQL, Power BI, and AI technologies.
+        </p>
+
+        <a href="#projects" class="btn">
+            View My Projects
+        </a>
+
+        <a href="https://github.com/kavyasreekaparthi-hub"
+           class="btn" target="_blank" rel="noopener noreferrer">
+            GitHub Profile
+        </a>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am an MCA graduate with a strong interest in
+            Data Analytics and Artificial Intelligence.
+            I have worked on projects involving business
+            dashboards, e-commerce fraud analysis, social
+            network analysis, and AI-powered KPI interpretation.
+
+            I enjoy working with data, identifying patterns,
+            generating insights, and building meaningful
+            data-driven solutions. I am continuously learning
+            and improving my technical skills.
+        </p>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills">
+
+            <div class="skill">Python</div>
+            <div class="skill">SQL</div>
+            <div class="skill">Excel</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">Pandas</div>
+            <div class="skill">NumPy</div>
+            <div class="skill">Data Cleaning</div>
+            <div class="skill">Data Visualization</div>
+            <div class="skill">Statistics</div>
+            <div class="skill">Streamlit</div>
+            <div class="skill">Gemini API</div>
+            <div class="skill">AWS</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects">
+
+            <!-- PROJECT 1: BANKING -->
+
+            <div class="project-card">
+
+                <h3>01. Modern Digital Banking Dashboard</h3>
+
+                <p>
+                    Developed as part of the Infosys Springboard
+                    internship. The project focuses on digital
+                    banking, account information management,
+                    and transaction processing.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong>
+                    Python, SQL, Database Concepts
+                </p>
+
+                <a href="https://github.com/kavyasreekaparthi-hub/modern_digital_banking_backend/tree/main"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 2: SOCIAL NETWORK -->
+
+            <div class="project-card">
+
+                <h3>02. Detection of Disjoint Interest Groups</h3>
+
+                <p>
+                    An academic Social Network Analysis project
+                    focused on detecting disjoint interest groups
+                    in online social networks.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong>
+                    Social Network Analysis, Google Colab
+                </p>
+
+                <a href="https://colab.research.google.com/drive/164JIa0MFqilkVKiq40WGPbeVFyoVfIYU#scrollTo=P-JDSBwQC7GV"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 3: AI KPI INTERPRETER -->
+
+            <div class="project-card">
+
+                <h3>03. AI-Powered KPI Interpreter</h3>
+
+                <p>
+                    Developed an AI-powered application that
+                    analyzes business KPIs and generates
+                    meaningful insights, identifies patterns
+                    and anomalies, and provides recommendations.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong>
+                    Python, Pandas, Streamlit, Gemini API
+                </p>
+
+                <a href="https://github.com/kavyasreekaparthi-hub/AI-Powered-KPI-Interpreter"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <!-- PROJECT 4: E-COMMERCE FRAUD -->
+
+            <div class="project-card">
+
+                <h3>04. E-commerce Fraud Analysis</h3>
+
+                <p>
+                    Developed an interactive Power BI report
+                    to analyze fraudulent e-commerce transactions.
+                    The dashboard presents fraud cases, fraud
+                    rate, transaction values, payment methods,
+                    and device categories.
+                </p>
+
+                <p>
+                    <strong>Technologies:</strong>
+                    Power BI, Data Analysis, Data Visualization
+                </p>
+
+                <a href="https://github.com/kavyasreekaparthi-hub/Fraudulent-E-commerce-Transaction/tree/main"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section class="education" id="education">
+
+        <h2 class="section-title">Education & Internship</h2>
+
+        <h3>Master of Computer Applications (MCA)</h3>
+
+        <p>CGPA: 9.2</p>
+
+        <h3>Infosys Springboard Internship</h3>
+
+        <p>
+            Modern Digital Banking Dashboard –
+            Intelligent Transaction and Account Management
+        </p>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+
+    <section id="certifications">
+
+        <h2 class="section-title">
+            Certifications & Achievements
+        </h2>
+
+        <div class="projects">
+
+            <!-- INFOSYS CERTIFICATE -->
+
+            <div class="project-card">
+
+                <h3>Infosys Springboard Internship</h3>
+
+                <p>
+                    Successfully completed the Infosys
+                    Springboard internship program and
+                    worked on the Modern Digital Banking
+                    Dashboard project.
+                </p>
+
+                <p>
+                    <strong>Organization:</strong>
+                    Infosys Springboard
+                </p>
+
+                <a href="certificates/infosys-certificate.pdf"
+                   target="_blank" rel="noopener noreferrer">
+                    View Internship Certificate →
+                </a>
+
+            </div>
+
+
+            <!-- CONFERENCE CERTIFICATE -->
+
+            <div class="project-card">
+
+                <h3>International Conference Project Selection</h3>
+
+                <p>
+                    Academic project selected for an
+                    international conference.
+                </p>
+
+                <p>
+                    <strong>Recognition:</strong>
+                    International Conference Selection
+                </p>
+
+                <a href="certificates/conference-certificate.pdf"
+                   target="_blank" rel="noopener noreferrer">
+                    View Conference Certificate →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Let's connect and explore opportunities!</p>
+
+        <a href="https://github.com/kavyasreekaparthi-hub"
+           class="btn" target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/kavya-sree-k-r-340b8432b/"
+           class="btn" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
+
+        <a href="mailto:kavyakaparthi@gmail.com"
+           class="btn">
+            Email Me
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Kavya Sree | AI Data Analyst Portfolio
+        </p>
+
+    </footer>
+
+</body>
+</html>
